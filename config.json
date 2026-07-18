@@ -1,0 +1,37 @@
+{
+  "source_csv": "data/immunization_sessions_raw.csv",
+  "output_db": "out/health.db",
+  "dataset_name": "immunization_sessions",
+  "id_column": "record_id",
+
+  "string_columns": ["district", "block", "vaccine", "age_group"],
+  "numeric_columns": ["doses_administered", "doses_wasted", "beneficiaries"],
+  "date_columns": ["session_date"],
+  "boolean_columns": ["cold_chain_ok"],
+
+  "date_formats": ["%Y-%m-%d", "%d/%m/%Y", "%d-%m-%Y"],
+  "title_case_columns": ["district", "block"],
+  "upper_case_columns": ["vaccine"],
+  "value_maps": {
+    "vaccine": { "PENTA": "PENTAVALENT" }
+  },
+  "fills": { "doses_wasted": 0 },
+
+  "validations": [
+    { "type": "not_null", "column": "district" },
+    { "type": "not_null", "column": "session_date" },
+    { "type": "not_null", "column": "doses_administered" },
+    { "type": "allowed_values", "column": "vaccine",
+      "values": ["BCG", "OPV", "PENTAVALENT", "MR", "DPT", "HEPB"] },
+    { "type": "min", "column": "doses_administered", "value": 0 },
+    { "type": "min", "column": "doses_wasted", "value": 0 },
+    { "type": "date_range", "column": "session_date",
+      "min": "2020-01-01", "max": "2027-12-31" }
+  ],
+
+  "aggregate": {
+    "group_by": ["district", "month", "vaccine"],
+    "sum": ["doses_administered", "doses_wasted", "beneficiaries"],
+    "derive": { "wastage_rate": "doses_wasted / (doses_administered + doses_wasted)" }
+  }
+}

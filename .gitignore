@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# generated artefacts
+out/
+*.db
+report.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

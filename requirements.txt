@@ -1,0 +1,4 @@
+pandas>=1.3
+# Optional: only needed if you point --config at a .yaml/.yml file.
+# The bundled config.json needs no extra dependency.
+# PyYAML>=5.4

@@ -1,0 +1,31 @@
+record_id,district,block,session_date,vaccine,age_group,doses_administered,doses_wasted,beneficiaries,cold_chain_ok
+R001,Bhopal,Kolar,2026-01-05,BCG,0-1,20,1,22,Y
+R002, bhopal ,Kolar,2026-01-06,bcg,0-1, 18 ,0,20,yes
+R003,Indore,Rau,15/01/2026,OPV,0-1,30,2,31,N
+R004,Indore,Rau,2026-01-15,Penta,0-1,25,1,26,true
+R005,Gwalior,Morar,2026-02-10,MR,1-2,40,3,42,1
+R005,Gwalior,Morar,2026-02-10,MR,1-2,40,3,42,1
+R007,Jabalpur,Sihora,2026-02-12,DPT,1-2,,1,10,N
+R008,,Huzur,2026-01-20,BCG,0-1,12,0,13,Y
+R009,Bhopal,Berasia,2026/13/40,OPV,0-1,15,1,16,Y
+R010,Indore,Mhow,2026-03-01,COVAXIN,2-5,50,2,55,N
+R011,Ujjain,Ghatiya,2026-03-05,MR,1-2, -5 ,0,10,N
+R012,Ujjain,Ghatiya,2026-03-05,Penta,0-1,abc,1,10,Y
+R013,Sagar,Rahatgarh,2026-02-18,HepB,0-1,22,0,24,yes
+R014,Sagar,Rahatgarh,2026-02-18,HEPB,0-1,23,0,25,yes
+R015,Rewa,Mauganj,2026-04-02,BCG,0-1,17,,18,N
+R016, Bhopal ,Kolar,2026-01-25,MR,1-2,35,2,37,TRUE
+R017,Indore,Rau,01-02-2026,OPV,0-1,28,1,29,N
+R018,Gwalior,Morar,2026-05-11,penta,0-1,26,1,27,0
+R019,Jabalpur,Sihora,2019-12-31,BCG,0-1,10,0,11,Y
+R020,Betul,Multai,2026-03-15,DPT,1-2,33,3,35,N
+R021,Betul,Multai,2026-03-15,dpt,1-2,34,3,36,n
+R022,Chhindwara,Amarwara,2026-04-20,MR,1-2,45,4,48,1
+R022,Chhindwara,Amarwara,2026-04-20,MR,1-2,45,4,48,1
+R024,Rewa,Mauganj,2026-04-22,HEPB,0-1,19,1,20,Y
+R025,Ujjain,Ghatiya,2026-05-02,BCG,0-1,21,0,23,yes
+R026,Sagar,Rahatgarh,2026-05-06,OPV,0-1,24,2,26,N
+R027,Bhopal,Berasia,2026-05-09,penta,0-1,29,1,30,true
+R028,Indore,Mhow,2026-06-01,MR,1-2,38,2,40,1
+R029,Gwalior,Morar,2026-06-03,DPT,1-2,31,3,33,N
+R030,Jabalpur,Sihora,2026-06-05,BCG,0-1,14,0,15,Y
